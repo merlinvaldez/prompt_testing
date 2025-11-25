@@ -1,0 +1,139 @@
+Resource Name,Resource Content
+Esperanza Rising,"""Excerpt: Esperanza Rising by Pam Muñoz Ryan\n\n\n\n\""Our land is alive, Esperanza,\"" said Papa, taking her small hand as they walked through the gentle slopes of the vineyard. Leafy green vines draped the arbors and the grapes were ready to drop. Esperanza was six and loved to walk with her papa through the winding rows, gazing up at him and watching his eyes dance with love for the land. \n\n\""This whole valley breathes and lives,\"" he said, sweeping his arm toward the distant mountains that guarded them. \""It gives us the grapes and then they welcome us.\"" He gently touched a wild tendril that reached into the row, as if it had been waiting to shake his hand. He picked up a handful of earth and studied it. \""Did you know that when you lie down on the land, you can feel it breathe? That you can feel its heart beating?\""\n\n \""Poppy, I want to feel it,\"" she said. \""Come.\"" They walked to the end of the row, where the incline of the land formed a grassy swell. \n\nPapa lay down on his stomach and looked up at her, patting the ground next to him. Esperanza smoothed her dress and knelt down. Then, like a caterpillar, she slowly inched flat next to him, their faces looking at each other. The warm sun pressed on one of Esperanza's cheeks and the warm earth on the other.\n\n She giggled.\n\n \""Shhh,\"" he said. \""You can only feel the earth's heartbeat when you are still and quiet.\"" She swallowed her laughter and after a moment said, \""I can't hear it, Poppy,\"" \n\n\""Aguantate tantito y la fruta caera en tu mano,\"" he said. \""Wait a little while and the fruit will fall in your hand. You must be patient, Esperanza.\"" \n\nShe waited and lay silent, watching Papa's eyes. And then she felt it. Softly at first. A gentle thumping. Then stronger. A resounding thud, thud, thud against her body. \n\nShe could hear it, too. The beat rushing in her ears. Shoomp, shoomp, shoomp. \n\nShe stared at Papa, not wanting to say a word. Not wanting to lose the sound. Not wanting to forget the feel of the heart of the valley. \n\nShe pressed closer to the ground, until her body was breathing with the earth's. And with Papa's. The three hearts beating together. \n\nShe smiled at Papa, not needing to talk, her eyes saying everything. And his smile answered hers. Telling her that he knew she had felt it. \n"""
+NYC Population Data,"Geography	Name	Level	Year	pop_hispanic_pct	pop_non_hispanic_asian_pct	pop_non_hispanic_black_pct	pop_non_hispanic_white_pct
+NYC	New York City	City	2022	29.10%	14.80%	20.30%	30.50%
+BX	The Bronx	Boro	2022	56.60%	3.90%	28.20%	8.30%
+BK	Brooklyn	Boro	2022	18.90%	12.30%	26.90%	35.70%
+MN	Manhattan	Boro	2022	26.20%	12.40%	11.90%	44.50%
+QN	Queens	Boro	2022	28.20%	26.10%	16.20%	22.90%
+
+"
+Google is testing Gemini AI agents that help you in video games,"{""title"":""Google is testing Gemini AI agents that help you in video games"",""content"":""<div id=\""readability-page-1\"" class=\""page\""><div id=\""zephr-anchor\""><p>Google just announced Gemini 2.0, and as part of its suite of news today, the company is revealing that it’s been exploring how AI agents built with Gemini 2.0 can understand rules in video games to help you out.</p><p>The agents can “reason about the game based solely on the action on the screen, and offer up suggestions for what to do next in real time conversation,” Google DeepMind CEO Demis Hassabis and CTO Koray Kavukcuoglu write <a href=\""https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024\"">in a blog post</a>. Hassabis and Kavukcuoglu also say that the agents can also “tap into Google Search to connect you with the wealth of gaming knowledge on the web.”</p><p>Google is testing the agents’ “ability to interpret rules and challenges” in games like <em>Clash of Clans</em> and <em>Hay Day </em>from Supercell<em>, </em>too,<em> </em>according to Hassabis and Kavukcuoglu.</p><p>I’m not surprised Google is chasing these ideas: in theory, an AI agent coaching you through a strategy or puzzle could be useful. It sounds like this work is very early, though, and I have many questions about whether or not these agents actually give sound advice. Based <a href=\""https://youtu.be/IKuGNHJBGsc?si=BpMz-af-30dGmJs8\"">on a video</a>, I’m not sure the agent is that helpful at the moment — do I really need an AI agent to remind me about quests?</p><p>Google is also investing in video games and AI in another way: creating playable virtual worlds on the fly from a prompt image using a “foundation world model” called Genie 2 <a href=\""https://www.theverge.com/2024/12/4/24313409/a-google-ai-model-can-create-playable-virtual-worlds-on-the-fly\"">that it showed off last week</a>. That work seems early, too: Genie 2 can only generate consistent worlds for “up to a minute,” <a href=\""https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/\"">Google says</a>.</p><p><em><strong>Update, December 11th</strong>: Added video.</em></p></div></div>""}"
+NASA believes it understands why Ingenuity crashed on Mars,"{""title"":""NASA believes it understands why Ingenuity crashed on Mars"",""content"":""<div id=\""readability-page-1\"" class=\""page\""><div>\n                      \n                      \n          <p>Eleven months after the <em>Ingenuity</em> helicopter made its final flight on Mars, engineers and scientists at NASA and a private company that helped build the flying vehicle said they have identified what probably caused it to crash on the surface of Mars.</p>\n<p>In short, the helicopter's on-board navigation sensors were unable to discern enough features in the relatively smooth surface of Mars to determine its position, so when it touched down, it did so moving horizontally. This caused the vehicle to tumble, snapping off all four of the helicopter's blades.</p>\n<h2>Delving into the root cause</h2>\n<p>It is not easy to conduct a forensic analysis like this on Mars, which is typically about 100 million miles from Earth. <em>Ingenuity</em> carried no black box on board, so investigators have had to piece together their findings from limited data and imagery.</p>\n<p>\""While multiple scenarios are viable with the available data, we have one we believe is most likely: Lack of surface texture gave the navigation system too little information to work with,\"" <a href=\""https://www.jpl.nasa.gov/news/nasa-performs-first-aircraft-accident-investigation-on-another-world/\"">said</a> <em>Ingenuity</em>’s first pilot, Håvard Grip of NASA's Jet Propulsion Laboratory, in a news release.</p>\n<p>A team from NASA and a company that specializes in unmanned aerial vehicles, AeroVironment, started by looking at the terrain where <em>Ingenuity</em> was operating over during its 72nd flight, on January 18 of this year. The helicopter’s navigation system tracked visual features on the surface using a downward-looking camera. During its initial flights, <em>Ingenuity</em> was able to discern pebbles and other features to determine its position. But nearly three years later,<em> Ingenuity</em> was flying in a region of Jezero Crater filled with steep, relatively featureless sand ripples.</p>\n\n          \n                      \n                  </div></div>""}"
+Gemini 2.0 Video,"Gemini 2.0 enables new kinds of multimodal AI agents. Agents that can see
+and hear the world around you. Think, plan, remember and take action. Gemini 2.0 is what enables Project Astra, our research prototype of a
+universal AI assistant. Using capabilities like multimodal
+memory and real-time information, it lets you understand your world, live. [user] What can you tell me about this sculpture? [agent] The sculpture you're seeing is called ""My World and Your World"" by Eva Rothschild located in Lewis Cubitt Park in London. [user] What kind of themes does her work explore? [agent] She creates abstract sculptures that invite viewers to interact with and interpret
+their surroundings in new ways. [narrator] Project Astra is multilingual, using native audio to seamlessly 
+switch languages as you speak. [friend 1, in French] Can you tell me something
+interesting about these lanterns? [agent, in French] Of course, I can
+tell you about the lanterns. The lanterns you see are part of the
+gateway to Chinatown in London. [friend 2, in Tamil] Can you tell
+me something else about this? [agent, in Tamil] Of course, this is
+the entrance to Chinatown in London. [narrator] We're taking this to the
+next step with Project Mariner with agents that can complete
+tasks on your behalf. You can ask it to do things
+like this that require multiple steps — doing research
+to look up the artist, then finding the painting and then shopping for the right supplies. The agent uses the web to take action
+and find what you're looking for. It plans and reasons at each step, always staying in your control and completing your task. Gemini 2.0 enables agents that can be applied across domains. We're exploring agents
+that can explore virtual worlds, assisting you in video games. [user] Where do you recommend
+I attack from on this base? [agent] Given the base layout, I recommend attacking from the
+bottom or south side. This direction allows you to target the town hall directly
+with your giants, while the wizards can handle
+the surrounding defenses. Gemini 2.0 can reason about the physical world, understanding 3D spatial environments and objects. These capabilities are being applied to robotics with agents that can assist you
+in your everyday physical environment. Learn more about how Gemini 2.0 is enabling the next generation of multimodal AI agents at deepmind.google/gemini"
+Childish Gambino,"- I've become a lot sweeter. Definitely, like a lot softer. I watched like ""The Great Mouse Detective"" at the beginning and
+I'm like (mimics crying) (Donald laughing) (cheerful music) - [Interviewer] What's
+the one role you'd like to redo and why? - I would like to redo Troy. - [Both] Troy and Abbot in the morning. - Not 'cause I would change anything. I was just like, it was just fun to do. - [Interviewer] You're revisiting him with ""Community, the Movie"". Is there one thing
+you're most excited for? - I'm most excited just to hang out with those guys again, really. I had so much fun on set and I really miss that kind of freedom. It's kinda like college,
+you have work to do but you're like, it's silly,
+it doesn't matter really. And that's how it kind
+of felt on ""Community"". We were dancing like no one was watching so it was really fun. - [Interviewer] I know
+there was a lot of improv on that set. What's the best yes and you've ever done? - There was one time I just
+always remember I was like, oh this is a great second line. Someone was pretending to be like at a bar and like a beautiful woman and they were like, why don't
+you like buy me a drink? And I remember the first thing
+that came out of my mouth was like, 'cause I'm homeless (laughing) and the crowd
+was like laughing so hard. I was like, I can't really
+beat this second line. Like I was like, oh that's enough. Everybody was expecting one thing and we got such a good like
+ending where people were like, oh yeah, this is good. And I was like, that's enough. Sometimes you just gotta
+know when to end it. - [Interviewer] Do you have a trick for keeping a straight face? - The trick I use for keeping
+a straight face is usually I just think about the crew
+would being like, fuck is this. So we're out in the cold, you know like I usually just
+think about like all the people who would like to go home, but
+sometimes it doesn't matter and sometimes they're laughing too. - [Interviewer] You also
+collaborate with your brother a lot, right? - I don't know if it's luck or what but like you know my brother is one of my favorite collaborators
+and it doesn't feel like work. We're like very similar
+people in a lot of ways. I'm named Donald after my dad. He's named Stephen after
+his brother who passed. He was like, you guys
+always had the relationship that we had before he died. So like it always feels
+really good to work with him 'cause it feels like we're
+honoring on some level, like a love story that got interrupted. - [Interviewer] It must be
+nice to work with someone who's seen you at every
+stage of your life. - Yeah, I think that's important. I think that's why we made sure that we had more than one kid. I feel bad for only kids just because I feel like, yeah, they get a lot more attention probably. But if you're like, is mom and dad crazy? And you have nobody to
+bounce that off with. Like you are like maybe,
+I don't know, are they? 'cause like that's what's helpful
+with brothers and sisters. They'll be like, no I remember that and this is what I
+remember and it helps. - [Interviewer] What's the one thing your kids would say about you? - I talk to myself a lot. I was at the grocery store
+with my son, my youngest, and I was talking to myself and
+he goes, what are you doing? It was like that ""Fleabag"" moment, but like, this is like season two where he is like,
+like, well where'd you go? - You just went somewhere. There. - I was like, oh, I was
+just talking to myself, is it annoying? And he said no. He's like, well it's weird and annoying. That's him in a nutshell. He is very truthful, in that
+sense, which is awesome. - [Interviewer] Is there one
+thing you wish you knew earlier about working with family? - I know there's bad things
+that come along with working with family and money and all this that they say you don't mix, but I have nothing to say other than like, I guess I'm just really
+lucky I get to work with like a best friend
+all the time and it's fun and when we hang out we work. Like that's the best part. It's like, well I'll
+go visit his like kids and like we'll hang out, but
+we end up talking about Lando and like breaking a story
+or something like that. Which is like, what else
+would you want to be able to hang out with your friend and be like, oh we're actually doing work too. - [Interviewer] Is there
+one thing you wanna bring to Star Wars as Lando? - I just want it to be fun. Like, as a Star Wars fan myself,
+like I think it's important that there just needs to
+be more fun being had. It's very hard to have fun right now. It's tough because there are
+very serious things happening and those are the only things
+that connect us, weirdly. So I get why things are serious, but part of the human experience,
+I believe, is we have a responsibility to have enjoyment. And I just feel like we're
+lacking in that department. Star Wars, I love it but sometimes it be super serious. Sometimes it be like way too serious and it's like everything that has to do with the Skywalker is like so serious. Everything you've heard about me is true. Lando, I think the best part
+about him is he's a scoundrel, you know. And I feel like that
+people can relate to that and he's probably like,
+man, this war is like whack. I just, I need money, you know? Which I feel everyone can relate to. So, I want to just bring fun to Star Wars. I just want it to be fun. - [Interviewer] What's one
+relationship lesson you learned in ""Mr. and Mrs. Smith""? - Don't let a fear of a fight
+get in the way of, you know, a good thing. You're sitting underneath
+a shelter I made. I made this fire, I got you this fish. - I build shelter, food, fire, water. - Fights are part of things having a form. You need form in order for something to be beautiful. I get it. Like, you know,
+like who wants to fight? It's like uncomfortable. Be respectful but don't be afraid of it 'cause sometimes I think
+that makes it worse. - [Interviewer] You also cast your mom in ""Mr. and Mrs. Smith"". Was she a natural in Hollywood? - I was very like impressed. Like, I actually feel really bad now 'cause like I didn't really run lines with her or anything like that. I was just like, here's the
+script, I'll see you on set. And she showed up and she knew her lines. I think over the years she's seen enough to know what's going on. When I first got started
+she was like, you know whose lines do you write, Alec Baldwins or Tracy Morgan? - [Interviewer] What's
+the one way being a father has changed your work? - I'm a lot cleaner in my songs. (laughs) I don't curse as much. I think I've softened
+as far as like trying to like shock people to make
+them feel certain things. Yeah, my girl used to see the
+like my feed and be like, ugh. Like, how are you watching that? And I'd be like, oh it's fine. And now I can tear up at
+the drop of a hat now. Watch ""Babe"" or something and I'm like, okay, we gotta go to bed. Like, you know, that's just
+something that happens. - [Interviewer] You have a film paired with your album ""Bando
+Stone &amp; the New World"". - Do know how to set a
+trap? (dramatic music) (animals growl) - I can sing.
+- You're useless. - [Interviewer] What's one survival skill you think everyone should learn? - I feel like knowing how
+to start fire is really, really helpful. Me and my wife have taken
+survival classes together. It's really fun. It's really cool to be able to make something from nothing. Also I watch a ton of ""Naked and Afraid"", so like, yeah, why don't they ever make shoes, guys? I don't know why they
+never make shoes first, but yeah, I know how to make shoes. - [Interviewer] You're
+retiring Childish Gambino after this album. Was there one moment you realized you didn't need him anymore? - I think there was just a
+moment of like, I just don't want to have to do this. Me and fam always were
+like, oh this is a character that can die. He always talked about
+like the death of Superman and I like endings, too. So I was like, oh, that's a
+good way to like get rid of it. I just don't wanna be 55 doing ""Bonfire"". Not because I would hate it,
+but I would just be like, I just don't want to have to. I had that on like ""30 Rock"", where I was like, oh I don't
+want to have to do this. Even though I had a lot of fun there and I really liked that show
+and I really liked those people and I had a great time
+and I learned a ton. Yeah, that's life. - [Interviewer] What's one
+thing that distinguishes Childish Gambino from Donald Glover? - Childish Gambino has nothing to lose. Childish Gambino believes
+in first and last place and Don Glover believes
+in like fourth place, third place, fifth place. - [Interviewer] Is there
+one piece of criticism that stuck with you? - Criticism-wise, I think we were doing a show
+at Berkeley, with Erykah Badu. I was really nervous
+'cause it's Erykah Badu and then afterwards we're kind
+of talking and hanging out. She was like, so what are
+you, like what are you doing that you, you know, really love? I was like, right now
+I'm working on this album and I'm really nervous about it because like, I don't know
+how people can feel about it because I want people to understand this and I want people to kind of get this. And I was like, do you ever do that? And she's like, I make what I like and they eat it how they want to eat it. How they eat it, whether they eat it with
+a fork, fast or on the go or if they're sitting
+there listening to me. All that stuff changes it
+and that's not your concern. You make what you wanna make. And that definitely
+changed like my trajectory I think, from that point. That, and I can't
+remember like what her... Man. Do you remember her name, fam? Damn. Mary Clayton. (claps) - [Fam] Yeah.
+- She told me to sing. She said, I don't know about
+all this rapping stuff but sing and then she made me eat
+a fish sandwich she had already bitten into. - [Interviewer] What's one
+piece of advice you would give to your younger self? - Simp hard for life. Like, you know, be a total
+simp and a total try-hard and like, you know, love
+that about yourself. (cheerful music)"
+Esperanza PDF,"""name:____________________________  \ndate:_____________________________  \n\ninstructions: read the passage carefully and answer all questions based on it. explain your answers completely, using evidence from the text.  \n\npassage:  \nto live and die in l.a. - 2pac  \n\nverse 1:  \nto live and die in l.a., where everybody is trying to fatten their pockets. many hustle for the cash; it's hard to knock it. everybody's got their own thing, currency chasing through hard times, worrying faces. shed tears as we bury brothers close to heart. what was a friend is now a ghost in the dark. cold part about it, brother"""

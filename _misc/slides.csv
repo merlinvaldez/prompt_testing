@@ -1,0 +1,1825 @@
+Iteration,Content
+1,"<!-- Slide 1: Agenda -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h1 style=""text-align: center; margin-top: 0;"">Technology, Rules, & Ethics: Research Skills after ""Number the Stars""</h1>
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-bottom: 15px; margin-top: 0;"">Slide 1: Agenda</h2>
+  <ul style=""margin: 10px 0;"">
+    <li><strong>Introduction:</strong> Transitioning from ""Number the Stars"" to understanding real-world research on the Holocaust.</li>
+    <li><strong>Researching & Rules:</strong> Exploring how technology—including AI agents—interprets and applies rules.</li>
+    <li><strong>Critical Thinking:</strong> Evaluating sources and advice from AI and the internet.</li>
+    <li><strong>Connecting the Past & Present:</strong> Why understanding history and technology’s impact is important.</li>
+    <li><strong>Ethical Research:</strong> Best practices when researching difficult or sensitive topics.</li>
+    <li><strong>Interactive Research Activity:</strong> Applying research skills in a Holocaust study using technology.</li>
+  </ul>
+  <table style=""width: 100%; border-collapse: collapse; margin: 15px 0;"">
+    <thead>
+      <tr>
+        <th style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Agenda Item</th>
+        <th style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Guiding Question</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Introduction</td>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">How can what we read connect to real world research skills?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Rules & Technology</td>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">How do computers and AI agents follow and interpret rules?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Critical Thinking</td>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Why is it important to question what we find online?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Ethics in Research</td>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">What challenges can we face when researching sensitive history?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Holocaust Research Task</td>
+        <td style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">How can we use technology to responsibly learn about the Holocaust?</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Today we’ll connect our learning from 'Number the Stars' to real-world research, focusing especially on how technology and rules affect what we learn.""</li>
+      <li>""We’ll talk about how computers—like AI agents—use rules, and how this can help or even limit our research.""</li>
+      <li>""Let’s discuss how we can think critically about the information we come across, especially on sensitive topics like the Holocaust.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Read through the agenda, pointing to each section to preview today’s learning.</li>
+      <li>Ask students to reflect on what they hope to learn or questions they have after reading ""Number the Stars.""</li>
+      <li>Emphasize the importance of learning from reliable sources, especially when dealing with history and technology.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 2: From Story to Real-Life Research -->
+<div style=""background:#fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 2: From ""Number the Stars"" to Real History</h2>
+  <ul>
+    <li><strong>""Number the Stars""</strong> tells the story of Annemarie and her friend escaping danger during the Holocaust.</li>
+    <li>Many real children and families were not as lucky and faced tragic outcomes.</li>
+    <li>Research helps us discover what really happened to people during this time.</li>
+    <li>Learning the facts strengthens our understanding and empathy beyond fiction.</li>
+  </ul>
+  <div style=""display:flex; align-items:center; gap:14px;"">
+    <span role=""img"" aria-label=""Book"">📚</span>
+    <span role=""img"" aria-label=""Magnifying Glass"">🔍</span>
+    <span role=""img"" aria-label=""Candle for Remembrance"">🕯️</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""‘Number the Stars’ gives us a story, but history gives us facts and real experiences to learn from.""</li>
+      <li>""When we research, we look for what actually happened—this helps us honor and remember those affected.""</li>
+      <li>""Today, we’ll see how technology and research let us get closer to the truth.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Point to the story elements vs. facts and discuss why both matter.</li>
+      <li>Encourage students to share one fact they learned from ""Number the Stars"" and one question they hope to answer with research.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 3: Technology and Rules in Research -->
+<div style=""background:#fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.09);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 3: Technology & Rules—Introducing AI Agents</h2>
+  <ul>
+    <li>AI agents—like Google’s Gemini—are designed to help us find information in games and research.</li>
+    <li>These AIs understand rules and give advice based on what they see on a screen or find online.</li>
+    <li>They search for facts, but their advice depends on the information available and how well they understand the rules.</li>
+  </ul>
+  <table style=""width:100%; border-collapse:collapse; margin-top:10px;"">
+    <thead>
+      <tr>
+        <th style=""border:1px solid #ccc; padding:7px;"">AI Agent Task</th>
+        <th style=""border:1px solid #ccc; padding:7px;"">How it Works</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">Give game tips</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Reads on-screen actions & uses game rules</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">Answer research questions</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Searches the web & connects facts</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">Suggest next steps</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Advises based on patterns it recognizes</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""display:flex; align-items:center; gap:10px; margin-top:10px;"">
+    <span role=""img"" aria-label=""Robot"">🤖</span>
+    <span role=""img"" aria-label=""Computer Screen"">💻</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Just like we follow rules in games, AI agents follow instructions and patterns to help us with research.""</li>
+      <li>""AI can connect us to information, but it only works as well as the rules and facts it has.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Use your mouse to highlight the table and discuss each “AI Agent Task.”</li>
+      <li>Pause and ask students: “How have you used AI or technology for help before?”</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 4: The Importance of Critical Thinking -->
+<div style=""background:#fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.12);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom:5px; margin-top: 0;"">Slide 4: Critical Thinking—Question Everything!</h2>
+  <ul>
+    <li>Not everything online is true—even advice from AI can be wrong or incomplete.</li>
+    <li>It’s important to check multiple sources before deciding what’s accurate.</li>
+    <li><strong>Ask yourself:</strong>
+      <ul>
+        <li>Who made this website or wrote this article?</li>
+        <li>Does it match what you’ve learned elsewhere?</li>
+        <li>Is it respectful and fair?</li>
+      </ul>
+    </li>
+  </ul>
+  <div style=""display:flex; align-items:center; gap:8px;"">
+    <span role=""img"" aria-label=""Thinking face"">🤔</span>
+    <span role=""img"" aria-label=""Checklist"">✅</span>
+    <span role=""img"" aria-label=""Magnifier"">🔍</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""AI and the internet are helpful tools, but they don’t always get things right.""</li>
+      <li>""If something sounds odd or upsetting, see if other trusted websites say the same thing.""</li>
+      <li>""Let’s practice critical thinking with every source we see—especially with topics as serious as the Holocaust.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Use your mouse to point to each question and ask the class for an example.</li>
+      <li>Highlight a source and model questioning its trustworthiness.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 5: Connecting Technology, Rules, and History -->
+<div style=""background: #fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom:5px; margin-top: 0;"">Slide 5: From AI in Games to Learning History</h2>
+  <ul>
+    <li><strong>AI in Games:</strong> Learns from what happens on the screen and suggests moves based on rules.</li>
+    <li><strong>Research AI:</strong> Tries to connect you with accurate facts from trusted sources.</li>
+    <li>Both depend on:
+      <ul>
+        <li><strong>Following clear rules</strong></li>
+        <li><strong>Access to good information</strong></li>
+      </ul>
+    </li>
+    <li>We must always:
+      <ul>
+        <li>Double-check the facts</li>
+        <li>Think for ourselves</li>
+      </ul>
+    </li>
+  </ul>
+  <table style=""width:100%; border-collapse:collapse; margin-top:10px;"">
+    <thead>
+      <tr>
+        <th style=""border:1px solid #ccc; padding:7px;"">In Games</th>
+        <th style=""border:1px solid #ccc; padding:7px;"">In Research</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">Knows game objectives</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Follows research questions</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">Uses game rules/programming</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Uses trustworthy websites</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""display:flex; align-items:center; gap:10px; margin-top:10px;"">
+    <span role=""img"" aria-label=""Game Controller"">🎮</span>
+    <span role=""img"" aria-label=""Book and Computer"">📖💻</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Technology follows rules just like we do—whether it's playing a video game or helping us learn history.""</li>
+      <li>""But, technology’s ‘rules’ only work if they’re based on the right information.""</li>
+      <li>""That’s why, as researchers, we always double check and think before we believe something new.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Use your mouse to point at the table and ask students to explain the similarities and differences out loud.</li>
+      <li>Encourage them to provide examples.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 6: Ethical Research on Sensitive Topics -->
+<div style=""background: #fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom:5px; margin-top:0;"">Slide 6: Researching Sensitive History Responsibly</h2>
+  <ul>
+    <li>The Holocaust is a painful and important part of history—approach all research with respect.</li>
+    <li>Choose sources that are factual, compassionate, and recommended by teachers or experts.</li>
+    <li>Some material may be upsetting. It’s okay to talk to a trusted adult about anything you read.</li>
+    <li>Never share or repeat information that you haven’t verified from a trusted source.</li>
+  </ul>
+  <div style=""display:flex; align-items:center; gap:10px;"">
+    <span role=""img"" aria-label=""Candle"">🕯️</span>
+    <span role=""img"" aria-label=""Shield"">🛡️</span>
+    <span role=""img"" aria-label=""Teacher"">👩‍🏫</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""It’s our responsibility to honor the truth and the people affected by history. Treat every source and every story with care.""</li>
+      <li>""If you ever feel uncomfortable or sad doing your research, it’s important to talk to a parent, teacher, or counselor.""</li>
+      <li>""Let’s be researchers who show respect and accuracy in every step we take.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Use your mouse to point to “trusted sources” and elaborate on what makes a source credible or recommended.</li>
+      <li>Pause to emphasize the importance of processing information with sensitivity.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 7: Interactive Research Activity Instructions -->
+<div style=""background: #fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom:5px; margin-top:0;"">Slide 7: Holocaust Research Activity—Instructions</h2>
+  <ul>
+    <li>Use the LiveBinders website or your teacher’s links to start researching the Holocaust.</li>
+    <li>Investigate: What really happened to Jewish families during the Holocaust?</li>
+    <li>Answer the guiding questions for each website you visit.</li>
+    <li>Write down facts, stories, or events that are new or meaningful to you.</li>
+    <li>Be prepared to discuss what you learned and how you confirmed each fact.</li>
+  </ul>
+  <table style=""width:100%; border-collapse:collapse; margin-top:10px;"">
+    <thead>
+      <tr>
+        <th style=""border:1px solid #ccc; padding:7px;"">Step</th>
+        <th style=""border:1px solid #ccc; padding:7px;"">Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">1. Open LiveBinders</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Access the Binder your teacher shares</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">2. Choose Website</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Select a recommended Holocaust history link</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">3. Read & Investigate</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Look for facts, stories, and evidence</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">4. Answer Questions</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Use guiding questions provided by your teacher</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #ccc; padding:7px;"">5. Record & Reflect</td>
+        <td style=""border:1px solid #ccc; padding:7px;"">Write down findings and emotions</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""display:flex; align-items:center; gap:10px;"">
+    <span role=""img"" aria-label=""Laptop"">💻</span>
+    <span role=""img"" aria-label=""Pencil and notebook"">✏️📓</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Work step-by-step, using the provided binder or links.""</li>
+      <li>""Focus on learning real facts, and always check the information with at least one other source.""</li>
+      <li>""Reflect on what you find—some stories will be hard to read, but learning is how we honor the past.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Use your screen annotation tool to walk students through each step in the table.</li>
+      <li>Pause and address student questions about the research process.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 8: Reflection and Ethics Pledge -->
+<div style=""background: #fff; padding:20px; margin-bottom:30px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom:5px; margin-top:0;"">Slide 8: Reflection: Our Ethics Pledge</h2>
+  <ul>
+    <li>After your research, reflect on these statements and discuss or check them off as true for you:
+      <ul>
+        <li><input type=""checkbox"" disabled> I used reliable and recommended sources for my research.</li>
+        <li><input type=""checkbox"" disabled> I respected the seriousness of Holocaust history.</li>
+        <li><input type=""checkbox"" disabled> I asked questions if I was unsure or felt upset.</li>
+        <li><input type=""checkbox"" disabled> I confirmed facts with more than one website.</li>
+        <li><input type=""checkbox"" disabled> I will share what I learned thoughtfully and honestly.</li>
+      </ul>
+    </li>
+  </ul>
+  <div style=""display:flex; align-items:center; gap:10px;"">
+    <span role=""img"" aria-label=""Handshake"">🤝</span>
+    <span role=""img"" aria-label=""Lightbulb"">💡</span>
+    <span role=""img"" aria-label=""Open Book"">📖</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s finish by reflecting on our ethics pledge—these are habits you can use for all research, not just today’s.""</li>
+      <li>""By being responsible researchers, you help keep history accurate and meaningful.""</li>
+      <li>""Thank you for handling today’s topic with care and respect.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Read through each pledge, pausing so students can reflect or give a thumbs-up for each.</li>
+      <li>Invite students to share what was most challenging or meaningful in their research today.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 9: Connecting Back—Why Research Matters -->
+<div style=""background: #fff; padding:20px; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom:2px solid #333; padding-bottom:5px; margin-top:0;"">Slide 9: Why Research & Honest Technology Matter</h2>
+  <ul>
+    <li>Learning about the Holocaust connects us to real people, teaching us empathy and the value of truth.</li>
+    <li>Technology can help us—but it’s only as good as the rules and information we give it.</li>
+    <li>Your research skills will help you in every subject and in life—always check, question, and care!</li>
+  </ul>
+  <div style=""display:flex; align-items:center; gap:10px;"">
+    <span role=""img"" aria-label=""Globe with Books"">🌍📚</span>
+    <span role=""img"" aria-label=""Puzzle"">🧩</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Research connects us to history and helps us avoid repeating mistakes of the past.""</li>
+      <li>""We can use technology to learn, but it’s our responsibility to make sure what we learn is true and respectful.""</li>
+      <li>""Thank you for becoming thoughtful, honest researchers today!""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Summarize the big idea: responsible research honors history and people.</li>
+      <li>Encourage students to keep using these habits in every topic they study.</li>
+    </ul>
+  </div>
+</div>"
+2,"<!-- Slide 1: Agenda & Goals -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h1 style=""text-align: center; margin-top: 0;"">Barwick's Ordinary: Introduction to Archaeology Vocabulary</h1>
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-bottom: 15px; margin-top: 0;"">Slide 1: Lesson Agenda & Goals</h2>
+  <ul>
+    <li><strong>Warm-Up:</strong> Predicting what remains from the past can survive for archaeologists to find, using a historic painting.</li>
+    <li><strong>Learning about Barwick's Ordinary:</strong> Exploring the story and significance of this site in colonial Maryland.</li>
+    <li><strong>Discovering Archaeology Methods:</strong> Understanding basic archaeology vocabulary by exploring real artifacts and site data.</li>
+    <li><strong>Vocabulary Matching:</strong> Connecting terms to artifacts using a virtual gallery.</li>
+    <li><strong>Summative Writing:</strong> Telling the story of Barwick’s Ordinary with new archaeology vocabulary.</li>
+  </ul>
+  <table style=""width:100%; border-collapse: collapse; margin-top: 12px;"">
+    <thead>
+      <tr style=""background-color: #f6f6f6;"">
+        <th style=""border: 1px solid #aaa; padding: 8px;"">Activity</th>
+        <th style=""border: 1px solid #aaa; padding: 8px;"">Skill/Concept Focus</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Warm-Up</td>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Observation, Prediction</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Exploring Barwick's</td>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Historical Context, Interpretation</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Virtual Gallery & Vocab</td>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Vocabulary, Artifact Analysis</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Summative Activities</td>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">Synthesis, Writing</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Today, we're going to step into the world of archaeology using Barwick's Ordinary—a real site from colonial Maryland—to learn how experts reconstruct the past.""</li>
+      <li>""We'll use old paintings, virtual galleries, and real artifacts to help us discover what survives from history and how archaeologists use evidence and vocabulary to communicate their findings.""</li>
+      <li>""You'll finish by writing your own version of Barwick's story, using your new archaeology words.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Briefly walk through the agenda. Emphasize how each step builds up your archaeology skills for the final writing task.</li>
+      <li>Encourage students to be curious about the painting and artifacts—like detectives looking for clues about the past.</li>
+      <li>Highlight that vocabulary is a key tool for archaeologists, and will be the focus of today’s activities.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 2: Warm-Up - Exploring the Painting -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 2: Warm-Up Activity - What Survives?</h2>
+  <p>Study the painting <em>The Village Tavern</em> by John Lewis Krimmel (c.1813-1814):</p>
+  <ul>
+    <li>Observe the people, objects, and activities in the scene—imagine you are an archaeologist.</li>
+    <li>Predict which objects are likely to survive after 225-250 years.</li>
+    <li>Consider which things will not likely survive and why.</li>
+  </ul>
+  <table style=""width:80%; margin: 15px auto; border-collapse: collapse;"">
+    <thead>
+      <tr style=""background: #f6f6f6;""><th style=""border: 1px solid #aaa; padding: 8px;"">Likely to Survive</th><th style=""border: 1px solid #aaa; padding: 8px;"">Unlikely to Survive</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">
+          🍶 Ceramic mugs<br>
+          🪙 Coins<br>
+          🍴 Metal utensils<br>
+          🧱 Bricks<br>
+          🍷 Glass bottles
+        </td>
+        <td style=""border: 1px solid #aaa; padding: 8px;"">
+          👗 Clothing<br>
+          📰 Newspapers<br>
+          🍖 Food items<br>
+          📜 Paper notes<br>
+          🎵 Sounds or smells
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <span style=""font-size: 1.2em;"">🔎</span>
+  <span style=""font-style: italic;"">Prompt: ""What clues in the painting would help us imagine what archaeologists might recover from this tavern scene? What clues might disappear with time?""</span>
+
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Not everything you see in the painting would last for archaeologists to find. Items made of metal, glass, or ceramic are much more likely to survive than items made of paper, food, or textiles.""</li>
+      <li>""This is a big challenge for archaeologists—they have to reconstruct past lives using just the evidence that remains after centuries.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Display the painting fullscreen. Slowly move the mouse to highlight (using your annotation tool if available) examples of objects in both 'Likely to Survive' and 'Unlikely to Survive' columns.</li>
+      <li>Ask students to justify their choices out loud or in chat.</li>
+      <li>Encourage students to be creative and consider things both above and below the surface.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 3: Barwick’s Ordinary in Context -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 3: The Story of Barwick's Ordinary</h2>
+  <ul>
+    <li>Barwick's Ordinary was a tavern and gathering place in Caroline County, Maryland, established around the 1770s.</li>
+    <li>The site included a tavern, ferry, courthouse, and warehouse—serving as the first county seat.</li>
+    <li>James Barwick received a license in 1775, with rules “not to suffer loose, idle, or disorderly persons to tipple, game, or cause disorder.”</li>
+    <li>By 1795, the site switched to agricultural use.</li>
+  </ul>
+  <span style=""font-size: 1.2em;"">📍</span> 
+  <span>Location: Caroline County, along the Choptank River, near modern Denton.</span><br>
+  <span style=""font-size: 1.2em;"">⏳</span> 
+  <span>Key Dates: 1774 (Barwick starts), 1775 (licensed), c.1783 (Denny manages), 1795 (agricultural use)</span>
+  <div style=""margin-top: 15px;"">
+    <img src=""https://upload.wikimedia.org/wikipedia/commons/5/57/Map_of_Maryland_Caroline_County.png"" alt=""Map of Caroline County, Maryland"" style=""max-width:40%; margin: 0 auto; border: 1px solid #aaa; display:block;"">
+    <p style=""text-align:center; font-size:0.95em;"">Map: Caroline County, Maryland (for context; attribution: Wikimedia Commons)</p>
+  </div>
+
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Barwick's Ordinary wasn't just a tavern—it was central to life in colonial Maryland. Think of it as a community hub where people ate, slept, did business, and heard news.""</li>
+      <li>""Its rules and records help us reconstruct not just what the site looked like, but also what life was like at the time.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Point at the map and context icons as you narrate key facts.</li>
+      <li>Encourage students to note the site’s functions: hospitality, travel, justice, storage, and community gathering.</li>
+      <li>Optional: Ask students, “What kinds of artifacts might be found on a site with so many different uses?”</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 4: Archaeology Vocabulary in Action -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 4: Archaeology Vocabulary in Action</h2>
+  <p>Let’s learn key archaeology vocabulary terms by connecting them to real objects from Barwick’s Ordinary.</p>
+  <table style=""width:100%; border-collapse: collapse;"">
+    <thead>
+      <tr style=""background-color:#f6f6f6;"">
+        <th style=""border:1px solid #aaa; padding:8px;"">Term</th>
+        <th style=""border:1px solid #aaa; padding:8px;"">Definition</th>
+        <th style=""border:1px solid #aaa; padding:8px;"">Example Object</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border:1px solid #aaa; padding:8px;"">Artifact</td>
+        <td style=""border:1px solid #aaa; padding:8px;"">An object made or altered by humans</td>
+        <td style=""border:1px solid #aaa; padding:8px;"">George II halfpenny</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #aaa; padding:8px;"">Site</td>
+        <td style=""border:1px solid #aaa; padding:8px;"">The place where archaeology is done</td>
+        <td style=""border:1px solid #aaa; padding:8px;"">Map of Barwick’s Ordinary site</td>
+      </tr>
+      <tr>
+        <td style=""border:1px solid #aaa; padding:8px;"">Feature</td>
+        <td style=""border:1px solid #aaa; padding:8px;"">A non-moveable part of a site, e.g., soil stain or hearth</td>
+        <td style=""border:1px solid #aaa; padding:8px;"">Drone photo of Feature 3 (storage pits)</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style=""margin-top:12px;"">🔲 For each term you learn, try to imagine or draw the object or feature it matches in your notes!</p>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Artifacts are the most direct evidence we have of daily life at Barwick’s, but features tell us about structures or pits that people used and left behind.""</li>
+      <li>""The site is like a giant puzzle. Each term you learn helps you understand how archaeologists read clues from that puzzle.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Use your mouse to highlight each term in the table as you explain. Reference photos of the real objects if available.</li>
+      <li>Pause between terms for students to note definitions and imagine what object or feature the term describes.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 5: Exploring the Virtual Gallery -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 5: Virtual Gallery Walk – Connecting Objects & Vocabulary</h2>
+  <p>Archaeologists at Barwick’s used these digital methods to discover and explain what was found on site. Let’s match artifacts and features to their archaeology terms.</p>
+  <ul>
+    <li><span style=""font-weight:bold;"">Photogrammetry:</span> Making 3D models from photographs (<a href=""https://www.sketchfab.com"" target=""_blank"">see example 3D bone die</a>).</li>
+    <li><span style=""font-weight:bold;"">Grid:</span> Stringing a grid at the site to track where each find is from.</li>
+    <li><span style=""font-weight:bold;"">Stratigraphy:</span> Reading layers of soil, like a cake with different flavors!</li>
+    <li><span style=""font-weight:bold;"">Attribute:</span> A special feature or mark on an artifact (e.g., maker’s mark on a tobacco pipe).</li>
+  </ul>
+  <span style=""font-size: 1.2em;"">🌐</span> <span>Try: ""Explore the <a href='https://artsteps.com' target='_blank'>virtual gallery</a> to view the 3D scans and match artifacts to terms!""</span>
+  <table style=""width:100%; border-collapse: collapse; margin-top: 10px;"">
+    <tr>
+      <td style=""border: 1px solid #aaa; padding: 8px; background: #e3f2fd;"">3D Model of Site (Photogrammetry)</td>
+      <td style=""border: 1px solid #aaa; padding: 8px; background: #fff;"">Bone die (Artifact, gaming piece)</td>
+      <td style=""border: 1px solid #aaa; padding: 8px; background: #e3f2fd;"">Feature 7 soil layers (Stratigraphy)</td>
+      <td style=""border: 1px solid #aaa; padding: 8px; background: #fff;"">Pipe bowl with maker’s mark (Attribute)</td>
+    </tr>
+  </table>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Visiting a virtual gallery is like doing archaeology online—look for artifacts, features, and connections.""</li>
+      <li>""Notice how each artifact has a story, and vocabulary helps you tell that story precisely.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Screen-share a walkthrough of the virtual gallery, pausing to click each object and narrate the associated term/definition.</li>
+      <li>Invite students to make a chart matching each artifact/feature to the correct vocabulary term.</li>
+      <li>Highlight special 3D features and how photographic techniques preserve archaeological context.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 6: Multiple Meanings & Mystery Finds -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 6: Multiple Meanings & Archaeological Mysteries</h2>
+  <ul>
+    <li><span style=""font-weight:bold;"">Patents</span>: Legal rights to land (not just objects or inventions!)</li>
+    <li><span style=""font-weight:bold;"">Incongruous Artifacts</span>: Native American tools were found above the remains of the tavern—likely moved by later earthworks, not evidence of direct contact.</li>
+    <li><span style=""font-weight:bold;"">Organic vs. Lithic:</span> Organic = once-living (e.g., bone die, megalodon tooth); Lithic = stone tool (e.g., Madison projectile point).</li>
+    <li><span style=""font-weight:bold;"">Sherd</span>: A broken fragment of pottery (e.g., Rhenish stoneware sherd).</li>
+  </ul>
+  <span style=""font-size: 1.2em;"">❓</span>
+  <span>Prompt: ""What are some possible explanations for finding unexpected artifacts (like a die at a site where gaming was forbidden)?""</span>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Context is everything—the position and layer where something is found helps tell us what it means.""</li>
+      <li>""Sometimes, seeming contradictions (like a gaming die at a no-gaming tavern) push us to investigate deeper.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Point to the keywords and have students share ideas about how artifacts can end up in unexpected places or layers.</li>
+      <li>Use annotation tools to underline “organic” and “lithic” in different artifact photos/models.</li>
+      <li>Encourage inquiry and hypothesis-building.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 7: Summative Vocabulary Matching -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 7: Summative Activity – Vocabulary Matching</h2>
+  <p>Test your knowledge! Match archaeology terms to objects from Barwick’s Ordinary using the interactive or offline PowerPoint version.</p>
+  <ul>
+    <li>Use the <a href=""https://www.genial.ly"" target=""_blank"">Genial.ly interactive</a> or PowerPoint to match vocabulary to objects.</li>
+    <li>Example pairs you’ll see:
+      <ul>
+        <li>Survey 🠖 Ground penetrating radar scan</li>
+        <li>Trowel 🠖 Photo of an archaeologist’s trowel</li>
+        <li>Grid 🠖 Photo of the mapped squares at the site</li>
+      </ul>
+    </li>
+    <li>When finished, a 'secret code' appears as a reward—see if you can discover it!</li>
+  </ul>
+  <span style=""font-size: 1.2em;"">🎲</span>
+  <span>Reflect: ""Why is using the correct archaeology term important when describing what you’ve found?""</span>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Precision in vocabulary is what makes archaeologists’ work reliable and how discoveries are shared worldwide.""</li>
+      <li>""Each term—whether it's artifact, feature, or stratigraphy—tells part of the story of discovery and context.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Demonstrate the matching activity on-screen, reading out the term and having students call out or type in their match before clicking.</li>
+      <li>Pause to discuss any terms that trip students up—use artifact photos as visual anchors.</li>
+      <li>Reveal and celebrate the secret code at the end.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 8: Story of Barwick’s – Synthesis Writing -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 8: Summative Writing – Telling the Story of Barwick’s Ordinary</h2>
+  <p><strong>Your challenge:</strong> Write a short story or paragraph about Barwick’s Ordinary, using at least 7-8 of the terms you have learned.</p>
+  <ul>
+    <li>In your story, mention real artifacts or evidence from the virtual gallery (e.g., bone die, pipe bowl, Rhenish sherd).</li>
+    <li>Be sure to use archaeology terms accurately and describe what each revealed about the lives of people at Barwick’s.</li>
+    <li>Think about how site context, features, and even incongruous finds could influence your story.</li>
+  </ul>
+  <span style=""font-size: 1.2em;"">📝</span> 
+  <span>Prompt: ""If you were the archaeologist at Barwick’s, how would you explain your discoveries to someone who has never been there?""</span>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Bring your discoveries to life—connect the vocabulary to real people and their activities at Barwick’s.""</li>
+      <li>""Stories help us make sense of the past and share what we discover with others.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Instruct students to pause the video and brainstorm a list of the vocabulary terms and artifacts to include.</li>
+      <li>Model writing an opening sentence using at least two terms (e.g., ""During the excavation of the site, I uncovered a remarkable artifact: a bone die..."").</li>
+      <li>Remind students to imagine the human story behind each object or feature.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 9: Reflection & Extension Activities -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);"">
+  <h2 style=""border-bottom: 2px solid #333; margin-top: 0;"">Slide 9: Reflection & Extension – Expanding Archaeological Perspectives</h2>
+  <ul>
+    <li>Consider: How did Barwick’s Ordinary connect to broader themes like colonial life, Native presence, and community identity?</li>
+    <li>Explore: What do the artifacts reveal about social rules (e.g., evidence of gaming despite the license), or the displacement of Native populations?</li>
+    <li>Extension: <i>Group research</i>—Each group reads one article about taverns/ordinaries in colonial America. Share out on how these ‘community centers’ varied by place and population (e.g., access for African-Americans or Native peoples).</li>
+    <li>Think local: If archaeologists excavated a site in <strong>New York City</strong> today, what might the population data and recovered artifacts say about modern diversity in different boroughs?</li>
+  </ul>
+  <table style=""width: 90%; border-collapse: collapse; margin-top: 15px;"">
+    <thead>
+      <tr style=""background-color: #f6f6f6;"">
+        <th style=""border:1px solid #aaa; padding:8px;"">Borough</th>
+        <th style=""border:1px solid #aaa; padding:8px;"">% Hispanic</th>
+        <th style=""border:1px solid #aaa; padding:8px;"">% Asian</th>
+        <th style=""border:1px solid #aaa; padding:8px;"">% Black</th>
+        <th style=""border:1px solid #aaa; padding:8px;"">% White</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style=""border:1px solid #aaa; padding:8px;"">Bronx</td><td style=""border:1px solid #aaa; padding:8px;"">56.6</td><td style=""border:1px solid #aaa; padding:8px;"">3.9</td><td style=""border:1px solid #aaa; padding:8px;"">28.2</td><td style=""border:1px solid #aaa; padding:8px;"">8.3</td></tr>
+      <tr><td style=""border:1px solid #aaa; padding:8px;"">Brooklyn</td><td style=""border:1px solid #aaa; padding:8px;"">18.9</td><td style=""border:1px solid #aaa; padding:8px;"">12.3</td><td style=""border:1px solid #aaa; padding:8px;"">26.9</td><td style=""border:1px solid #aaa; padding:8px;"">35.7</td></tr>
+      <tr><td style=""border:1px solid #aaa; padding:8px;"">Manhattan</td><td style=""border:1px solid #aaa; padding:8px;"">26.2</td><td style=""border:1px solid #aaa; padding:8px;"">12.4</td><td style=""border:1px solid #aaa; padding:8px;"">11.9</td><td style=""border:1px solid #aaa; padding:8px;"">44.5</td></tr>
+      <tr><td style=""border:1px solid #aaa; padding:8px;"">Queens</td><td style=""border:1px solid #aaa; padding:8px;"">28.2</td><td style=""border:1px solid #aaa; padding:8px;"">26.1</td><td style=""border:1px solid #aaa; padding:8px;"">16.2</td><td style=""border:1px solid #aaa; padding:8px;"">22.9</td></tr>
+    </tbody>
+  </table>
+  <span style=""font-size: 1.2em;"">🔬</span>
+  <span>Prompt: ""How might future archaeologists reconstruct our own communities from what we leave behind, including data, artifacts, and social practices?""</span>
+  <div style=""margin: 18px 0 10px; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Talking Points</h3>
+    <ul>
+      <li>""Artifacts and context help explain not just individual lives, but also patterns of community, culture, and change—past and present.""</li>
+      <li>""Population data and continued research can show how different groups contributed to the life of a place, much as we analyzed Barwick’s and now NYC’s communities.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 10px 0; padding: 12px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3>Teacher Directions</h3>
+    <ul>
+      <li>Guide students to reflect on what “future archaeologists” might say about your classroom, home, or city.</li>
+      <li>For group extension activity: Assign each group an article and have them record key findings to share out.</li>
+      <li>Connect the NYC data table to the archaeological idea of material evidence reflecting lived diversity and change.</li>
+    </ul>
+  </div>
+</div>"
+3,"<!-- Slide 1: Agenda -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h1 style=""text-align: center; margin-top: 0;"">Connecting Literature and Math: Exploring Area with Esperanza Rising</h1>
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-bottom: 15px; margin-top: 0;"">Slide 1: Agenda</h2>
+  <ul style=""margin: 10px 0;"">
+    <li><strong>Introduction:</strong> Connect Esperanza’s story to mathematics and introduce the concept of area.</li>
+    <li><strong>Area Vocabulary:</strong> Learn and act out key vocabulary: row, column, area, multiply.</li>
+    <li><strong>Relating Area to Multiplication:</strong> Use visual models and literary context to show how multiplication helps us find area.</li>
+    <li><strong>Illustrative Example:</strong> Work through a vineyard problem involving rows and columns—just like in Esperanza’s story.</li>
+    <li><strong>We Do:</strong> Solve an area problem together as a class, applying both math and text connections.</li>
+    <li><strong>You Do:</strong> Partner task to solve a new, similar problem.</li>
+    <li><strong>Sneak Peek:</strong> Preview tomorrow’s independent activity—using the square counting shortcut.</li>
+    <li><strong>Exit Ticket:</strong> Area assessment using a picture of “The Dog Park.”</li>
+  </ul>
+  <table style=""width: 100%; border-collapse: collapse; margin: 15px 0;"">
+    <thead>
+      <tr>
+        <th style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Topic</th>
+        <th style=""border: 1px solid #ddd; padding: 10px; text-align: left;"">Key Question</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">Connecting Literature & Math</td>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">How are stories like Esperanza’s vineyard connected to math concepts like area?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">Vocabulary & Motions</td>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">What does “area” mean and how can we act it out?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">Finding Area</td>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">How does multiplying rows and columns help us find area?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">Applying Concepts</td>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">How can we solve area problems using real-life examples?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">Practice & Assessment</td>
+        <td style=""border: 1px solid #ddd; padding: 10px;"">Can I use what I learned to solve new problems?</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul style=""margin: 10px 0;"">
+      <li>""Today, we’re combining our reading skills and our math skills! We’ll explore how Esperanza’s vineyard connects to our math concept of area.""</li>
+      <li>""We’ll use vocabulary from both the story and math, and move around to practice with motions for words like row, column, and area.""</li>
+      <li>""By the end of today, you’ll know how to find the area of shapes using multiplication—just like counting the rows and columns in a vineyard.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul style=""margin: 10px 0;"">
+      <li>Introduce the lesson, explaining how today’s learning connects Esperanza Rising and math.</li>
+      <li>Read the agenda with students and preview the lesson flow, emphasizing both the math and the story connections.</li>
+      <li>Ask students to think about how math shows up in stories or real life, and turn and talk with a neighbor for 1 minute.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 2: Esperanza and the Vineyard – Setting the Scene -->
+<div style=""background: #eaf4fc; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #26547c; padding-bottom: 5px;"">Slide 2: Esperanza and the Vineyard – Setting the Scene</h2>
+  <p><strong>Text Excerpt:</strong><br>
+  ""Leafy green vines draped the arbors and the grapes were ready to drop. Esperanza was six and loved to walk with her papa through the winding rows, gazing up at him and watching his eyes dance with love for the land.""</p>
+  <ul>
+    <li>Rows and columns of grape vines create a real-life grid—just like the arrays we use in math!</li>
+    <li>The land is made up of sections containing grapes—can we figure out how much land is covered? That’s using area!</li>
+  </ul>
+  <div style=""display: flex; gap: 30px;"">
+    <div style=""flex: 1;"">
+      <span style=""font-size:40px;"" role=""img"" aria-label=""grapes"">🍇</span>
+      <span style=""font-size:40px;"" role=""img"" aria-label=""field rows"">🌱🌱🌱<br>🌱🌱🌱<br>🌱🌱🌱</span>
+      <p style=""font-size:14px; color: #26547c;"">(3 rows × 3 columns = 9 grape vines)</p>
+    </div>
+    <div style=""flex: 2;"">
+      <ul>
+        <li>Each grape vine takes up a “square” of the field.</li>
+        <li>We can find ""how much land"" the grapes cover by counting or multiplying the rows and columns.</li>
+      </ul>
+    </div>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #d6ecfa; border-left: 5px solid #39a7ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s imagine ourselves in Esperanza’s vineyard. As we read, picture the land in rows and columns of grapevines.""</li>
+      <li>""In math, we call this kind of setup an <strong>array</strong>, and when we find out how much of something covers the land, we’re talking about <strong>area</strong>.""</li>
+      <li>""Today, we’ll see how those ideas from the story help us understand area in math.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #d6ecfa; border-left: 5px solid #39a7ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Project or read aloud the excerpt. Ask students: ""What do you notice about how the vines are planted?""</li>
+      <li>Draw attention to the visual: point out the rows and columns of the emoji field.</li>
+      <li>Have students close their eyes and imagine walking through a vineyard grid—rows and columns on all sides.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 3: Vocabulary in Story and Math – Let's Move! -->
+<div style=""background: #fff8f1; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #cf7123; padding-bottom: 5px;"">Slide 3: Vocabulary in Story and Math – Let's Move!</h2>
+  <ul>
+    <li><strong>Row</strong>: A line going side to side—like one path of grapevines.</li>
+    <li><strong>Column</strong>: A line going up and down—like stacks of vines in each row.</li>
+    <li><strong>Area</strong>: How much space something covers (like the field of grapevines).</li>
+    <li><strong>Multiply</strong>: Putting groups together to find the total.</li>
+  </ul>
+  <table style=""width: 60%; margin: 0 auto; border-collapse: collapse;"">
+    <tr>
+      <td style=""border:1px solid #efa94a; padding: 8px; text-align:center;"">
+        <span style=""font-size:24px; font-family:monospace;"">➡️ ROW ➡️</span>
+      </td>
+    </tr>
+    <tr>
+      <td style=""border:1px solid #efa94a; padding: 8px; text-align:center;"">
+        <span style=""writing-mode: vertical-lr; text-orientation: mixed; font-size:24px;"">⬇️ COLUMN ⬇️</span>
+      </td>
+    </tr>
+  </table>
+  <div style=""text-align:center; margin-top:10px;"">
+    <span style=""font-size:32px;"" role=""img"" aria-label=""hands moving"">🤲✋👐</span>
+    <p><em>Act it out! Make hand motions for 'row' (side to side), 'column' (up and down), and 'area' (spread hands wide to show space).</em></p>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fde9d7; border-left: 5px solid #ef6c00;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s practice the vocabulary that Esperanza’s Papa might use in the vineyard, and that we use in math. Let’s all act these out together!""</li>
+      <li>""We can use our bodies to remember—let’s stretch out for 'area' and show rows and columns with our arms.""</li>
+      <li>""Whenever you hear these words, use your hands to help you remember the meaning.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fde9d7; border-left: 5px solid #ef6c00;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Lead students as a whole group in creating hand motions for each word.</li>
+      <li>Guide the movement: ""All together, point your arms across for 'row,' up and down for 'column,' and wide for 'area'.""</li>
+      <li>Invite students to create their own motions and share with the group.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 4: Area and Arrays – Math from the Vineyard -->
+<div style=""background: #f3f9f3; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #377c3b; padding-bottom: 5px;"">Slide 4: Area and Arrays – Math from the Vineyard</h2>
+  <ul>
+    <li>Rows and columns in a vineyard make an <strong>array</strong>.</li>
+    <li>Each square in the array is like a square section of land.</li>
+    <li>Counting all the squares tells us the <strong>area</strong> of that section.</li>
+    <li>Don’t want to count one-by-one? We can <strong>multiply!</strong></li>
+  </ul>
+  <table style=""border: 1px solid #377c3b; margin: 0 auto; width: 150px; text-align: center;"">
+    <tr>
+      <td>■</td><td>■</td><td>■</td>
+    </tr>
+    <tr>
+      <td>■</td><td>■</td><td>■</td>
+    </tr>
+    <tr>
+      <td>■</td><td>■</td><td>■</td>
+    </tr>
+  </table>
+  <p style=""text-align:center; margin-top:10px;""><strong>Rows = 3</strong> <span style=""margin: 0 10px;"">|</span> <strong>Columns = 3</strong> <span style=""margin: 0 10px;"">|</span> <strong>Area = $3 \times 3 = 9$</strong></p>
+  <div style=""margin: 15px 0; padding: 10px; background: #e7f7e7; border-left: 5px solid #67c887;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s talk about how Esperanza’s vineyard would look in math. Each row of grape vines makes a line, and columns go up and down. If we fill a grid with 3 rows and 3 columns, how many total grapevines?""</li>
+      <li>""Instead of counting one at a time, we can use multiplication: $3$ rows times $3$ columns equals $9$ squares of land.""</li>
+      <li>""This is exactly what we do to find area in math!""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e7f7e7; border-left: 5px solid #67c887;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Point to each row and ask students to count how many squares are in each row and column.</li>
+      <li>Use your cursor or on-screen annotation to shade in each row as you count.</li>
+      <li>Emphasize how the multiplication equation $3 \times 3 = 9$ matches the total count.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 5: Literary Math Problem – Esperanza’s Vineyard -->
+<div style=""background: #fcf7e3; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #ccb92b; padding-bottom: 5px;"">Slide 5: Literary Math Problem – Esperanza’s Vineyard</h2>
+  <ul>
+    <li><strong>Suppose Papa has 4 rows of grape vines.</strong></li>
+    <li><strong>There are 6 vines in each row.</strong></li>
+    <li><strong>What is the area of the section Papa and Esperanza walk through?</strong></li>
+  </ul>
+  <table style=""border: 1px solid #ccb92b; margin: 0 auto; width:210px; text-align:center;"">
+    <tr>
+      <td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td>
+    </tr>
+    <tr>
+      <td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td>
+    </tr>
+    <tr>
+      <td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td>
+    </tr>
+    <tr>
+      <td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td>
+    </tr>
+  </table>
+  <p style=""text-align:center; margin-top:10px;""><strong>Rows = 4, Columns = 6 | Area = $4 \times 6 = 24$</strong></p>
+  <div style=""margin: 15px 0; padding: 10px; background: #fbf5db; border-left: 5px solid #ffe066;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s help Papa and Esperanza! If there are 4 rows and 6 grape vines in each row, what is the total area? Remember, each square represents one grapevine’s spot in the field.""</li>
+      <li>""So, $4$ rows $\times$ $6$ columns equals $24$ squares. That’s the area they cover together.""</li>
+      <li>""We used context from the story and our math vocabulary!""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #fbf5db; border-left: 5px solid #ffe066;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Guide students through labeling each row and column. Highlight the equation $4 \times 6 = 24$ on the screen.</li>
+      <li>Ask: ""Who can share how this looks like a vineyard in Esperanza’s story?""</li>
+      <li>Encourage students to draw or use hands to show 4 rows and 6 columns.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 6: Area Model Song & Chant Break -->
+<div style=""background: #f0e5ff; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #8747b2; padding-bottom: 5px;"">Slide 6: Area Model Song & Chant Break</h2>
+  <ul>
+    <li>Let’s take a break and move! This song helps us remember <strong>area</strong>, <strong>rows</strong>, and <strong>columns</strong>—just like in the vineyard!</li>
+    <li>Singing and moving will help us remember how to find area with multiplication—math can be fun!</li>
+  </ul>
+  <div style=""text-align:center;"">
+    <a href=""https://youtu.be/WYJsQo7ZTC4"" target=""_blank"" style=""font-size:24px; color: #8747b2; text-decoration: underline;"">🎵 Area Model Multiplication Song 🎵</a>
+    <br>
+    <span style=""font-size:32px;"" role=""img"" aria-label=""sing and dance"">🕺💃🎤</span>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #ede6fa; border-left: 5px solid #ab74e4;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s stand up and do the area model song together. Show the hand motions for row and column while we sing!""</li>
+      <li>""Songs help us remember math strategies and make the learning stick.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #ede6fa; border-left: 5px solid #ab74e4;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Click the video link and play the song for the class.</li>
+      <li>Model or spotlight student hand motions for row, column, and area as they sing along.</li>
+      <li>Pause halfway and ask students to show with their arms what the “area” would look like in the vineyard.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 7: We Do – Area Practice Problem Together -->
+<div style=""background: #eaffea; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #00b140; padding-bottom: 5px;"">Slide 7: We Do – Area Practice Problem Together</h2>
+  <ul>
+    <li>Let’s solve a problem together:</li>
+    <li><span style=""background: #ccffd2;"">In the corner of the vineyard, there’s a patch with 5 rows and 2 vines in each row. What is the area of this patch?</span></li>
+  </ul>
+  <table style=""border: 1px solid #00b140; margin: 0 auto; width: 90px; text-align: center;"">
+    <tr><td>■</td><td>■</td></tr>
+    <tr><td>■</td><td>■</td></tr>
+    <tr><td>■</td><td>■</td></tr>
+    <tr><td>■</td><td>■</td></tr>
+    <tr><td>■</td><td>■</td></tr>
+  </table>
+  <p style=""text-align:center; margin-top:10px;""><strong>Rows = 5, Columns = 2 | Area = $5 \times 2 = 10$</strong></p>
+  <div style=""margin: 15px 0; padding: 10px; background: #dcf8e4; border-left: 5px solid #27ae60;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s count the rows—1, 2, 3, 4, 5. There are 2 labels in each row. So $5 \times 2 = 10$ squares.""</li>
+      <li>""The area of this patch is $10$ square units. That’s how you use multiplication for area!""</li>
+      <li>""If we wanted to, we could also use repeated addition: $2 + 2 + 2 + 2 + 2 = 10$.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #dcf8e4; border-left: 5px solid #27ae60;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Point to the sample array and count rows and columns aloud with the class.</li>
+      <li>Annotate or shade each row as you go.</li>
+      <li>Invite a student to write the multiplication and repeated addition equations on-screen.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 8: You Do – Partner Area Task -->
+<div style=""background: #f9eafc; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #b4439c; padding-bottom: 5px;"">Slide 8: You Do – Partner Area Task</h2>
+  <ul>
+    <li>Work with a partner to draw and solve this vineyard problem:</li>
+    <li><span style=""background: #efc6e7;"">Esperanza and Papa planted a new grape patch with 3 rows and 7 vines in each row. What is the area of their new patch?</span></li>
+  </ul>
+  <table style=""border: 1px solid #b4439c; margin: 0 auto; width: 220px; text-align: center;"">
+    <tr><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td></tr>
+    <tr><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td></tr>
+    <tr><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td></tr>
+  </table>
+  <p style=""text-align:center; margin-top:10px;""><strong>Area = $3 \times 7 = 21$</strong></p>
+  <div style=""margin: 15px 0; padding: 10px; background: #f3d5f8; border-left: 5px solid #cd64c8;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""With your partner, draw an array to show 3 rows of 7 vines. Count them, then write the multiplication equation.""</li>
+      <li>""Finding area in the vineyard is just like finding area on paper – use what you know from the story and math.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #f3d5f8; border-left: 5px solid #cd64c8;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Direct students to work in pairs, drawing arrays on paper or whiteboards.</li>
+      <li>Encourage them to write both the multiplication equation and the answer.</li>
+      <li>Walk around, listen in on partners’ reasoning, and offer clarifications as needed.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 9: Sneak Peek & Exit Ticket – Show What You Know! -->
+<div style=""background: #e3f2fd; padding: 20px; margin-bottom: 30px; border-radius: 8px;"">
+  <h2 style=""border-bottom: 2px solid #2386c8; padding-bottom: 5px;"">Slide 9: Sneak Peek & Exit Ticket – Show What You Know!</h2>
+  <ul>
+    <li><strong>Sneak Peek:</strong> Tomorrow you'll learn the square counting shortcut for finding area faster—exciting new math tools ahead!</li>
+    <li><strong>Exit Ticket:</strong> ""The Dog Park"" area problem</li>
+    <li>Directions: Find the area of the dog park in the image. Write your answer and an equation that explains your thinking.</li>
+  </ul>
+  <table style=""border: 1px solid #2386c8; margin: 0 auto; width: 180px; text-align: center;"">
+    <tr>
+      <td>🐶</td><td>⬜️</td><td>⬜️</td><td>⬜️</td>
+    </tr>
+    <tr>
+      <td>⬜️</td><td>⬜️</td><td>⬜️</td><td>⬜️</td>
+    </tr>
+    <tr>
+      <td>⬜️</td><td>⬜️</td><td>⬜️</td><td>⬜️</td>
+    </tr>
+  </table>
+  <p style=""text-align:center; margin-top:10px;""><strong>How many squares? What is the area?</strong></p>
+  <div style=""margin: 15px 0; padding: 10px; background: #cfecff; border-left: 5px solid #73c2fb;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""You did an amazing job connecting Esperanza’s story to math today.""</li>
+      <li>""Tomorrow we will get even better at finding area—and faster too!""</li>
+      <li>""Show what you know by solving the dog park problem. Count the squares and write your math sentence.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #cfecff; border-left: 5px solid #73c2fb;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Show the dog park visual on the screen.</li>
+      <li>Read the prompt aloud and remind students to show both their answer and a multiplication equation.</li>
+      <li>After time is up, have students turn in their sticky notes. Sort these into “Got It,” “Close,” or “Didn’t Get It” to plan future lessons.</li>
+    </ul>
+  </div>
+</div>"
+4,"<!-- Slide 1: Agenda -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h1 style=""text-align: center; margin-top: 0;"">After Number the Stars: Holocaust Research</h1>
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px; margin-top: 0;"">Slide 1: Agenda</h2>
+  <ul style=""margin: 10px 0;"">
+    <li>Introduction to Holocaust research after reading <em>Number the Stars</em></li>
+    <li>Understanding the real events behind the novel</li>
+    <li>Guidelines for respectful and responsible research</li>
+    <li>Exploring research tools: LiveBinders & reliable sources</li>
+    <li>Research task: What happened to Jews during the Holocaust?</li>
+    <li>Reflecting on personal responses to challenging history</li>
+    <li>Sharing and discussing research findings</li>
+  </ul>
+  <table style=""width: 100%; border-collapse: collapse; margin: 15px 0;"">
+    <thead>
+      <tr>
+        <th style=""border: 1px solid #ccc; padding: 10px; text-align: left;"">Agenda Topic</th>
+        <th style=""border: 1px solid #ccc; padding: 10px; text-align: left;"">Essential Questions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">Holocaust Overview</td>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">What were the real events that inspired <em>Number the Stars</em>?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">Research Guidelines</td>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">How can we research difficult events respectfully?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">Research Task</td>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">What happened to Jewish people who were caught during the Holocaust?</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">Reflection & Sharing</td>
+        <td style=""border: 1px solid #ccc; padding: 10px;"">How did learning about these histories make you feel?</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Today, we begin an important activity that helps us understand the real-life events behind <em>Number the Stars</em>.""</li>
+      <li>""Our goal is to learn about what happened to Jewish people during the Holocaust, especially those who were caught.""</li>
+      <li>""We’ll discuss how to research with care and respect, and then you will dive into a guided research activity.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Read through the agenda with students and identify key learning goals.</li>
+      <li>Encourage any initial questions or thoughts about stepping into this research.</li>
+      <li>Prepare students for sensitive content; remind them of the classroom's supportive environment.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 2: Context and Purpose -->
+<div style=""background: #f8f8f8; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 2: Why Research After Number the Stars?</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">📚</span> <strong>Linking Fiction to History:</strong> After reading Annemarie’s story, we learn about real children affected by the Holocaust.</li>
+    <li><span style=""font-size:1.2em;"">🔍</span> <strong>Building Understanding:</strong> Researching what really happened helps us grasp the true impact and bravery shown during this time.</li>
+    <li><span style=""font-size:1.2em;"">💬</span> <strong>Empathy and Awareness:</strong> Exploring history helps us reflect on courage, humanity, and the importance of standing up against injustice.</li>
+  </ul>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Fiction brings us close to the characters’ feelings, but research shows us the truth of what thousands really faced.""</li>
+      <li>""By understanding actual events, we honor the memory of real people and learn important lessons for today.""</li>
+      <li>""As researchers, we handle this history with care and respect.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Invite students to share thoughts on how fiction and history connect.</li>
+      <li>Guide students to consider the unique value of learning from real events in addition to stories.</li>
+      <li>Point to each bullet, pausing for student reactions before moving on.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 3: Research Guidelines -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 3: Researching Sensitive History</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">⚠️</span> <strong>Be emotionally prepared:</strong> The Holocaust is difficult to learn about. It's okay to have strong feelings or questions.</li>
+    <li><span style=""font-size:1.2em;"">🙋‍♂️🙋‍♀️</span> <strong>Ask Questions:</strong> If something is confusing or upsetting, you can always ask a teacher or a trusted adult.</li>
+    <li><span style=""font-size:1.2em;"">🤝</span> <strong>We Respect:</strong> These were real people with real stories. Handle all information kindly and thoughtfully.</li>
+    <li><span style=""font-size:1.2em;"">✋</span> <strong>Take Breaks:</strong> If you ever need to pause, please let me know. Your feelings are always important.</li>
+  </ul>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""As we research, it's important to remember these are real stories—real families, real children.""</li>
+      <li>""If today's lesson ever feels too hard, you can always ask for a break or share your feelings.""</li>
+      <li>""We're learning together and supporting each other.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Read each point aloud, using the corresponding emoji as a visual cue.</li>
+      <li>Point to the ""Take Breaks"" bullet and reassure students of the classroom safety net.</li>
+      <li>Encourage students to share their strategies for handling hard emotions while reading or researching.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 4: Using LiveBinders & Research Tools -->
+<div style=""background: #f8f8f8; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 4: Where Will We Research?</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">🌐</span> <strong>LiveBinders Collection:</strong> A digital binder with links to safe, kid-friendly Holocaust resources.</li>
+    <li><span style=""font-size:1.2em;"">🔗</span> <a href=""https://www.livebinders.com/b/1510156"" target=""_blank"">Click here: Holocaust Research Binder</a> (Test before class!)</li>
+    <li><span style=""font-size:1.2em;"">🧭</span> <strong>Stay on Approved Sites:</strong> For this project, use teacher-approved websites only.</li>
+    <li><span style=""font-size:1.2em;"">📝</span> <strong>Guided Questions:</strong> Each site may include questions to help focus your research.</li>
+  </ul>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""We will use a special online binder called LiveBinders—it's like a digital folder with website links and questions.""</li>
+      <li>""These sites are chosen to help you learn responsibly and safely.""</li>
+      <li>""Remember to stick to the provided sites and use the questions to guide you.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Demonstrate navigating to the LiveBinders site with your mouse pointer.</li>
+      <li>Highlight the importance of using only teacher-approved sites for accuracy and student safety.</li>
+      <li>Show students an example of a question they might encounter on one of the research pages.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 5: Holocaust Research Question -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 5: Main Research Task</h2>
+  <div style=""font-size:1.15em; margin-bottom:10px;"">
+    <strong>Essential Question:</strong>
+    <blockquote style=""padding: 8px 15px; background: #edefed; border-left: 4px solid #555;"">What happened to Jewish people who were caught during the Holocaust?</blockquote>
+  </div>
+  <ul>
+    <li><span style=""font-size:1.2em;"">🔎</span> Research what happened to Jews who were discovered by Nazis during World War II.</li>
+    <li><span style=""font-size:1.2em;"">✍️</span> Take notes about where they were taken, what life was like in concentration camps, and what dangers they faced.</li>
+    <li><span style=""font-size:1.2em;"">💡</span> Focus on facts that help explain what was different from Annemarie's friend in the novel.</li>
+  </ul>
+  <table style=""margin-top:15px; width:100%; border: 1px solid #ccc;"">
+    <tr>
+      <th style=""border: 1px solid #ccc; padding: 7px; text-align: left;"">Research Focus</th>
+      <th style=""border: 1px solid #ccc; padding: 7px; text-align: left;"">Example Questions</th>
+    </tr>
+    <tr>
+      <td style=""border: 1px solid #ccc; padding: 7px;"">Concentration camps</td>
+      <td style=""border: 1px solid #ccc; padding: 7px;"">What was daily life like for prisoners?</td>
+    </tr>
+    <tr>
+      <td style=""border: 1px solid #ccc; padding: 7px;"">Escaping the Nazis</td>
+      <td style=""border: 1px solid #ccc; padding: 7px;"">How did some people try to hide or escape?</td>
+    </tr>
+    <tr>
+      <td style=""border: 1px solid #ccc; padding: 7px;"">After capture</td>
+      <td style=""border: 1px solid #ccc; padding: 7px;"">What happened to families after they were caught?</td>
+    </tr>
+  </table>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""The main question we’re answering is: What happened to Jews who were caught during the Holocaust?""</li>
+      <li>""Be specific in your research—look for details about where people were taken and what their experiences were.""</li>
+      <li>""Compare what you find to what you know about Annemarie’s friend in the story.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Read the essential research question aloud while highlighting it with your mouse.</li>
+      <li>Demonstrate how to break down a big question into smaller research tasks using the table.</li>
+      <li>Pause and invite students to ask clarifying questions before beginning their research.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 6: Research Note Organizer -->
+<div style=""background: #f8f8f8; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 6: Taking Effective Research Notes</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">📝</span> Use this table to keep notes clear and organized.</li>
+  </ul>
+  <table style=""width:100%; border:1px solid #aaa; margin: 12px 0;"">
+    <tr style=""background:#ddd;"">
+      <th style=""padding:8px; border:1px solid #aaa;"">Research Focus</th>
+      <th style=""padding:8px; border:1px solid #aaa;"">Key Facts or Quotes</th>
+      <th style=""padding:8px; border:1px solid #aaa;"">How This Helps Answer the Question</th>
+    </tr>
+    <tr>
+      <td style=""padding:8px; border:1px solid #aaa;"">Concentration Camps</td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+    </tr>
+    <tr>
+      <td style=""padding:8px; border:1px solid #aaa;"">Escape Attempts</td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+    </tr>
+    <tr>
+      <td style=""padding:8px; border:1px solid #aaa;"">Life After Capture</td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+    </tr>
+  </table>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""The table on this slide is your note-taking organizer—fill it out as you find information.""</li>
+      <li>""Write one or two facts for each area, using your own words or copying important quotes.""</li>
+      <li>""Think about how each fact helps you answer the main research question.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Model filling out one row of the table on-screen, using a sample fact from the LiveBinder.</li>
+      <li>Direct students to copy this structure into their digital notebooks or on paper.</li>
+      <li>Encourage students to keep notes brief and to focus on answering the big question.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 7: Reflection & Responding to Difficult History -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 7: Reflecting on What You’ve Learned</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">💭</span> After researching, pause and consider:
+      <ul>
+        <li>How did it feel to learn about these real events, compared to reading the novel?</li>
+        <li>What parts of the real history were most surprising or emotional for you?</li>
+        <li>Why is it important to remember these stories today?</li>
+      </ul>
+    </li>
+    <li><span style=""font-size:1.2em;"">🗣️</span> Be prepared to share a brief reflection with your group.</li>
+  </ul>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Research like this can be emotional, and it's normal to have big feelings afterward.""</li>
+      <li>""Take a few minutes to write or think quietly about your reaction—your insights are valuable.""</li>
+      <li>""Remember, we study history not just to know what happened, but to understand why it matters now.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Give students two minutes of quiet reflection time.</li>
+      <li>Encourage journaling, drawing, or quiet personal thought as ways to process emotions.</li>
+      <li>Point out the importance of sharing and listening to one another with care.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 8: Sharing Research Findings -->
+<div style=""background: #f8f8f8; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 8: Discuss and Share</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">🗨️</span> Share one key fact from your research notes with your group.</li>
+    <li><span style=""font-size:1.2em;"">📖</span> Listen to your classmates and compare what you discovered.</li>
+    <li><span style=""font-size:1.2em;"">🤔</span> Talk about any similarities or differences between what you learned and <em>Number the Stars</em>.</li>
+  </ul>
+  <table style=""width:100%; border:1px solid #aaa;"">
+    <tr>
+      <th style=""padding:8px; border:1px solid #aaa;"">Student</th>
+      <th style=""padding:8px; border:1px solid #aaa;"">Key Fact</th>
+    </tr>
+    <tr>
+      <td style=""padding:8px; border:1px solid #aaa;"">[Student name]</td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+    </tr>
+    <tr>
+      <td style=""padding:8px; border:1px solid #aaa;"">[Student name]</td>
+      <td style=""padding:8px; border:1px solid #aaa;""></td>
+    </tr>
+  </table>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Our classroom is a space for sharing and learning together. Every fact you find helps all of us understand more.""</li>
+      <li>""Compare what you’ve learned with your classmates and note both common themes and unique findings.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Model sharing a fact by filling out one row in the table with a sample key finding.</li>
+      <li>Encourage every student to participate by adding to the table or by speaking aloud.</li>
+      <li>Highlight respectful listening and discussion skills during sharing time.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 9: Why Do We Study the Holocaust? -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.07);"">
+  <h2 style=""border-bottom: 2px solid #444; padding-bottom: 5px; margin-bottom: 15px;"">Slide 9: The Importance of Remembering</h2>
+  <ul>
+    <li><span style=""font-size:1.2em;"">🕯️</span> <strong>So We Don’t Forget:</strong> Remembering the Holocaust honors the victims and their courage.</li>
+    <li><span style=""font-size:1.2em;"">🌎</span> <strong>Preventing Injustice:</strong> Studying history teaches us to stand up against hate and injustice, wherever we see it.</li>
+    <li><span style=""font-size:1.2em;"">🫂</span> <strong>Courage and Kindness:</strong> We can all be upstanders by helping others and showing respect for everyone.</li>
+  </ul>
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top: 0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""The Holocaust is a reminder of the dangers of hate and the power of courage and kindness.""</li>
+      <li>""By learning about these events, you are helping to keep these important lessons alive and relevant.""</li>
+      <li>""Let’s think about how we, too, can stand up against injustice and help others.""</li>
+    </ul>
+  </div>
+  <div style=""margin: 15px 0; padding: 10px; background: #e6f7ff; border-left: 5px solid #1890ff;"">
+    <h3 style=""margin-top: 0;"">Teacher Directions</h3>
+    <ul>
+      <li>Address each visual/emoji as you talk, reinforcing each main lesson from the discussion.</li>
+      <li>Invite students to share one personal action they can take to be an upstander.</li>
+      <li>Thank students for their thoughtful participation and close the lesson on a positive, hopeful note.</li>
+    </ul>
+  </div>
+</div>"
+5,"<!-- Slide 1: Agenda and Learning Goals -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h1 style=""text-align: center; margin-top: 0;"">Barwick's Ordinary: Introduction to Archaeology Vocabulary</h1>
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-bottom: 15px; margin-top: 0;"">Slide 1: Agenda & Learning Goals</h2>
+  <ul>
+    <li><strong>Warm-Up:</strong> Analyze ""The Village Tavern"" painting and predict what artifacts archaeologists might discover from the scene.</li>
+    <li><strong>Barwick’s Story:</strong> Explore the significance of Barwick’s Ordinary and its role in Colonial America.</li>
+    <li><strong>Virtual Gallery:</strong> Connect vocabulary terms to real artifacts found at Barwick’s Ordinary.</li>
+    <li><strong>Matching Terms:</strong> Match key archaeology terms to corresponding objects/categories.</li>
+    <li><strong>Storytelling:</strong> Write the story of Barwick’s Ordinary using archaeology vocabulary.</li>
+  </ul>
+  <table style=""width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 1em;"">
+    <thead>
+      <tr>
+        <th style=""border: 1px solid #ddd; padding: 7px;"">Activity</th>
+        <th style=""border: 1px solid #ddd; padding: 7px;"">Key Skill</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Warm-Up Painting Analysis</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Predictive Reasoning / Observation</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Investigate Barwick's Story</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Historical Contextualization</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Virtual Artifact Gallery</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Vocabulary Application / Analysis</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Term Matching & Writing</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Synthesis / Written Communication</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style=""margin: 15px 0; padding: 10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""This lesson will help us think like archaeologists as we piece together the story of Barwick’s Ordinary using evidence from artifacts and vocabulary.""</li>
+      <li>""We’ll start by looking at a historic painting and imagining what archaeologists could find centuries later.""</li>
+      <li>""Along the way, we’ll connect new terms to real-world discoveries and use them as we write our own version of Barwick’s story.""</li>
+      <li>""Let’s keep an open mind and use critical thinking skills as we explore the past.""</li>
+    </ul>
+  </div>
+
+  <div style=""margin: 15px 0; padding: 10px; background: #e2f0d9; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Walk through each agenda point, making clear connections to the lesson’s main goals.</li>
+      <li>Point to the agenda table and emphasize how each activity builds toward understanding key vocabulary and its use in context.</li>
+      <li>Encourage students to jot down questions they have about terms or the painting as you proceed.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 2: Warm-Up - Analyzing ""The Village Tavern"" -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 2: Warm-Up – What Would Archaeologists Find?</h2>
+  <p>Take a close look at the painting <em>The Village Tavern</em> by John Lewis Krimmel (1813/1814). Imagine you were an archaeologist digging at the tavern site 225 years later.</p>
+  <ul>
+    <li>What objects in the painting do you think archaeologists could find?</li>
+    <li>Which objects would NOT survive for archaeologists to recover? Why?</li>
+  </ul>
+  <div style=""text-align:center; margin: 10px 0;"">
+    <img src=""https://upload.wikimedia.org/wikipedia/commons/4/45/John_Lewis_Krimmel_-_Village_Tavern_-_1813-1814.jpg"" alt=""The Village Tavern painting by John Lewis Krimmel. Interior of a bustling tavern with people eating, drinking, and socializing."" style=""max-width:90%; height:auto; border: 1px solid #ccc;"">
+    <p style=""font-size:0.9em; color:#777;"">The Village Tavern (John Lewis Krimmel, 1813-1814). In the center, a woman and child attempt to bring a man home from drinking while other patrons read newspapers and a mail carrier enters.</p>
+  </div>
+  <div style=""background:#f0f4c3; padding:10px; margin-top:10px; border-left: 4px solid #cddc39;"">
+    <strong>🕵️‍♂️ Quick Poll:</strong>
+    <ul>
+      <li>Check off the items you expect might be found by archaeologists:</li>
+    </ul>
+    <ul style=""list-style: none; margin: 0;"">
+      <li><input type=""checkbox""> Clay pipes</li>
+      <li><input type=""checkbox""> Newspapers</li>
+      <li><input type=""checkbox""> Drinking glasses</li>
+      <li><input type=""checkbox""> Wooden tables</li>
+      <li><input type=""checkbox""> Metal coins</li>
+      <li><input type=""checkbox""> Bread or food remains</li>
+    </ul>
+  </div>
+  <div style=""margin-top:12px; padding:10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s closely observe this painting and use our imaginations: which items here might still remain for future archaeologists to find? Why might other items not survive?”</li>
+      <li>""For example, glass and metal objects are often found at historical sites, but things made of paper or food usually decay and disappear.""</li>
+      <li>""This is the beginning of thinking like an archaeologist—connecting what we see in the present with what endures in the ground.""</li>
+    </ul>
+  </div>
+  <div style=""margin-top:12px; padding:10px; background: #e2f0d9; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Annotate the painting onscreen, circling examples of durable vs. fragile materials.</li>
+      <li>Pause to let students predict and discuss in pairs, encouraging them to use evidence from the artwork.</li>
+      <li>Summarize responses, emphasizing the importance of material type in archaeological discovery.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 3: The Story of Barwick's Ordinary -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 3: The Story of Barwick’s Ordinary</h2>
+  <ul>
+    <li>Barwick’s Ordinary: A tavern, home, and community center established in Caroline County, Maryland in the late 1700s.</li>
+    <li>Located along the Choptank River, it served as a ferry stop, tobacco warehouse, and the first county seat.</li>
+    <li>James Barwick became the innkeeper in 1774-1776 and was licensed to run the tavern (with rules against gambling and disorder).</li>
+    <li><strong>Ordinaries</strong> (taverns) were essential gathering places in Colonial America for news, food, mail, and meetings.</li>
+    <li>Archaeological findings help us confirm stories and reveal details about life at Barwick’s.</li>
+  </ul>
+  <table style=""width: 100%; border-collapse: collapse; margin: 0 0 14px 0;"">
+    <tr>
+      <td style=""border: 1px solid #ddd; padding: 9px;"">
+        <strong>Historical Uses</strong>
+        <ul style=""margin: 4px 0;"">
+          <li>Mail pickup 💌</li>
+          <li>Food, drink, and lodging 🍗🍺</li>
+          <li>Community decisions 🗣️</li>
+        </ul>
+      </td>
+      <td style=""border: 1px solid #ddd; padding: 9px;"">
+        <strong>Key Dates</strong>
+        <ul style=""margin: 4px 0;"">
+          <li>1774-1776: Barwick is innkeeper</li>
+          <li>1775: Licensed for operation</li>
+          <li>~1795: Site becomes farmland</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+  <div style=""background: #fff3cd; padding: 10px; margin: 10px 0; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Barwick’s Ordinary was more than a tavern—it was a cornerstone of its community, offering a glimpse into daily life and work in Colonial Maryland.""</li>
+      <li>""Notice the strict rules on conduct—like prohibiting gambling and disorder. We’ll see later how archaeology can sometimes reveal what records don’t.""</li>
+      <li>""Every artifact found at a site like this adds to our understanding of who lived there and what life was like.""</li>
+    </ul>
+  </div>
+  <div style=""background: #e2f0d9; padding: 10px; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Highlight the timeline table and point out main historical roles of the site.</li>
+      <li>Ask students to consider what daily life at Barwick’s might have involved based on these details.</li>
+      <li>Encourage students to make connections to the painting and their initial warm-up predictions.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 4: Archaeology Vocabulary and Artifact Connections -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 4: Key Archaeology Vocabulary at Barwick’s</h2>
+  <p>As archaeologists examined Barwick’s Ordinary, they used special terms to describe the site and objects found. See how each vocabulary word matches something real from Barwick’s:</p>
+  <table style=""width: 100%; border-collapse: collapse; margin: 15px 0;"">
+    <thead>
+      <tr>
+        <th style=""border: 1px solid #ddd; padding: 7px 4px;"">Term</th>
+        <th style=""border: 1px solid #ddd; padding: 7px 4px;"">Example / Object</th>
+        <th style=""border: 1px solid #ddd; padding: 7px 4px;"">Explanation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #ddd;"">Artifact</td>
+        <td style=""border: 1px solid #ddd;"">George II halfpenny</td>
+        <td style=""border: 1px solid #ddd;"">A human-made object used in daily life at the tavern.</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd;"">Feature</td>
+        <td style=""border: 1px solid #ddd;"">Soil stains and storage pits (Feature 3)</td>
+        <td style=""border: 1px solid #ddd;"">Structures in soil that reveal past human activity.</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd;"">Sherd</td>
+        <td style=""border: 1px solid #ddd;"">Rhenish stoneware fragment</td>
+        <td style=""border: 1px solid #ddd;"">Broken piece of pottery often found at historical sites.</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd;"">Stratigraphy</td>
+        <td style=""border: 1px solid #ddd;"">Distinct soil layers in Feature 7</td>
+        <td style=""border: 1px solid #ddd;"">The layering of soils that helps date discoveries.</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd;"">Organic</td>
+        <td style=""border: 1px solid #ddd;"">Drilled megalodon tooth</td>
+        <td style=""border: 1px solid #ddd;"">Remnants of once-living things, possibly used as ornaments.</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""margin-top:12px; padding:10px; background: #fff3cd; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Each object found at Barwick’s Ordinary tells a piece of its story. Archaeologists use words like ‘artifact’ or ‘feature’ to interpret what they see.""</li>
+      <li>""Understanding these terms helps us make sense of the physical evidence and how archaeologists reconstruct history.""</li>
+      <li>""We’ll get to practice using these words ourselves—with real examples from the site.""</li>
+    </ul>
+  </div>
+  <div style=""margin-top:12px; padding:10px; background: #e2f0d9; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Hover your cursor over each term in the table and briefly describe its role in the archaeological process.</li>
+      <li>Encourage students to repeat the vocabulary aloud and ask them to find these examples in the virtual gallery after this slide.</li>
+      <li>Direct attention to any images or 3D models shown; ask students to relate physical evidence to term definitions.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 5: The Puzzle of Context in Archaeology -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 5: Context – Putting the Pieces Together</h2>
+  <p>Archaeologists use <strong>context</strong>—the location, proximity, and relationship of artifacts and features—to build a complete picture of the past. Without context, artifacts lose their meaning.</p>
+  <div style=""display: flex; align-items: flex-start; margin-top: 20px;"">
+    <div style=""flex: 1;"">
+      <ul>
+        <li><strong>Example 1:</strong> Native tools found <em>above</em> tavern remains: likely moved during later construction, not evidence of interaction.</li>
+        <li><strong>Example 2:</strong> Bone die found though gambling was banned—shows real life might differ from written rules!</li>
+      </ul>
+    </div>
+    <div style=""flex: 1;"">
+      <img src=""https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=300&q=80"" alt=""Layers of soil in an archaeological dig"" style=""max-width:95%; border: 1px solid #ccc;"">
+      <p style=""font-size:0.85em; color:#777;"">Soil layers (stratigraphy) help archaeologists understand when and how objects were left behind.</p>
+    </div>
+  </div>
+  <div style=""background: #fff3cd; padding: 10px; margin: 10px 0; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Context turns a single artifact into part of a larger story. Where and how something is found is as important as what it is.""</li>
+      <li>""Sometimes context can solve mysteries—like Native tools found after the tavern was abandoned, or objects that contradict official rules.""</li>
+      <li>""Let’s think about what stories we can tell by looking at where things are found.""</li>
+    </ul>
+  </div>
+  <div style=""background: #e2f0d9; padding: 10px; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Draw or use the cursor to trace the position of items in a sample diagram or site image.</li>
+      <li>Pause and invite students to reflect: “Why is context so important in archaeology?”</li>
+      <li>Model working through a context-based hypothesis using an example from Barwick’s Ordinary.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 6: Methods and Tools – How Archaeologists Work -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 6: Archaeology Tools & Techniques at Barwick’s</h2>
+  <p>Modern archaeologists use many tools and methods to study sites like Barwick’s:</p>
+  <ul>
+    <li><strong>Trowel</strong>: Specialized hand tool for careful digging.</li>
+    <li><strong>Photogrammetry</strong>: Making 3D models from photographs.</li>
+    <li><strong>Grid System</strong>: Using strings and pegs to record precise object locations.</li>
+    <li><strong>Ground Penetrating Radar (GPR)</strong>: Helps locate buried features before digging.</li>
+    <li><strong>Mapping & Drone Photography</strong>: Captures the site layout from above.</li>
+  </ul>
+  <div style=""margin: 10px 0;"">
+    <img src=""https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=300&q=80"" alt=""Archaeologist's trowel tool on archaeological site"" style=""max-width:90%; border: 1px solid #ccc;"">
+    <span style=""font-size:0.9em; color:#777;"">A flat-bladed trowel used for careful excavation.</span>
+  </div>
+  <div style=""background: #fff3cd; padding: 10px; margin: 10px 0; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""These tools help ensure discoveries are accurate and meaningful. For example, a trowel is precise—different from a usual garden shovel.""</li>
+      <li>""Photogrammetry and drone mapping bring new technology into the study of old sites—allowing us to create virtual galleries you can explore online.""</li>
+      <li>""Each method ensures we gather not just artifacts, but reliable information about their context.""</li>
+    </ul>
+  </div>
+  <div style=""background: #e2f0d9; padding: 10px; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Point out visuals and explain briefly how each tool/method is used, using a pointer or drawing attention onscreen.</li>
+      <li>Ask: “Which tool would you be most interested to try as an archaeologist?”</li>
+      <li>Encourage students to share prior knowledge or experiences with similar tools or technology.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 7: Matching Activity – Practice with Key Terms -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 7: Vocabulary and Object Matching Practice</h2>
+  <p>Now it’s your turn! Practice matching archaeology terms to real examples from Barwick’s Ordinary using the virtual art gallery or interactive activity.</p>
+  <table style=""width: 100%; border-collapse: collapse; margin: 10px 0;"">
+    <thead>
+      <tr>
+        <th style=""border: 1px solid #ddd; padding: 7px;"">Term</th>
+        <th style=""border: 1px solid #ddd; padding: 7px;"">Correct Object</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Lithic</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Madison projectile point (stone tool)</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Attribute</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Pipe bowl with maker’s mark</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Incongruous</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Cord-marked pottery above tavern remains</td>
+      </tr>
+      <tr>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Patent</td>
+        <td style=""border: 1px solid #ddd; padding: 7px;"">Legal record of land ownership</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style=""background: #f0f4c3; padding:10px; margin-top:10px; border-left: 4px solid #cddc39;"">
+    <strong>📝 Activity Directions:</strong>
+    <ul>
+      <li>For each vocabulary word, match it to a corresponding object in the virtual gallery or complete the worksheet version.</li>
+      <li>When you’ve finished, note the “secret code” revealed by the matching activity.</li>
+    </ul>
+  </div>
+  <div style=""background: #fff3cd; padding: 10px; margin: 10px 0; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Matching activities are a great way to check your understanding—can you make the right connections between words and objects?""</li>
+      <li>""Remember, some terms may even connect to more than one object, depending on how you explain your reasoning.""</li>
+      <li>""Afterward, you’ll get a secret code—don’t forget to write it down!""</li>
+    </ul>
+  </div>
+  <div style=""background: #e2f0d9; padding: 10px; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Demonstrate how to navigate the virtual gallery and give a sample match as a model.</li>
+      <li>Pause to let students try matching on their own or in small groups.</li>
+      <li>If possible, annotate live, showing where to find information for support and checking answers together.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 8: Writing the Story – Bringing Vocabulary to Life -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 8: Writing – Tell the Story of Barwick’s Ordinary</h2>
+  <p>Bring everything together by writing your version of Barwick’s story, using at least 7-8 vocabulary terms learned from archaeology.</p>
+  <ul>
+    <li>Include the site’s historical background, what was found by archaeologists, and how evidence from the ground connects to what we know from the records.</li>
+    <li>Use words like <em>artifact, feature, stratigraphy, context, sherd, patent, trowel, grid</em>, etc., in your narrative.</li>
+    <li>Be creative! Imagine how the people who lived or visited Barwick’s might have experienced it.</li>
+  </ul>
+  <div style=""background: #f0f4c3; padding:10px; margin-top:10px; border-left: 4px solid #cddc39;"">
+    <strong>💡 Writing Prompt:</strong>
+    <em>“Using the vocabulary we’ve learned, tell the story of Barwick’s Ordinary as if you were either an archaeologist discovering it, or a tavern guest from the 1700s who saw these events unfold.”</em>
+  </div>
+  <div style=""background: #fff3cd; padding: 10px; margin: 10px 0; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""This is your opportunity to show what you know—use archaeological vocabulary to tell a rich, thoughtful story.""</li>
+      <li>""Try to connect the discoveries back to life in Colonial Maryland and how evidence helps us reconstruct the past.""</li>
+      <li>""Stories are a powerful way to bring history and science together.""</li>
+    </ul>
+  </div>
+  <div style=""background: #e2f0d9; padding: 10px; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Point to the writing prompt, highlighting the vocabulary list.</li>
+      <li>Model the start of a story verbally, using one or two vocabulary terms.</li>
+      <li>Encourage students to draft ideas and share opening sentences with a partner or the whole class before writing independently.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 9: Reflection & Extension – Archaeology and Society -->
+<div style=""background: #fff; padding: 20px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"">
+  <h2 style=""border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;"">Slide 9: Reflection and Beyond</h2>
+  <ul>
+    <li><strong>Discuss:</strong> How do ordinaries like Barwick’s help us understand issues of community, displacement, and diversity in Colonial America?</li>
+    <li><strong>Research Extensions:</strong> Investigate roles of Native peoples and African-American populations at sites like Barwick’s.</li>
+    <li><strong>Connection to Today:</strong> How do technologies like photogrammetry or AI assistants (like Gemini 2.0) transform archaeology?</li>
+  </ul>
+  <div style=""background: #f0f4c3; padding:10px; margin-top:10px; border-left: 4px solid #cddc39;"">
+    <strong>🔍 Reflection Check:</strong>
+    <ul>
+      <li>What was most surprising about Barwick’s Ordinary?</li>
+      <li>How did the objects found change your view of the past?</li>
+      <li>What questions do you have for archaeologists based on today’s lesson?</li>
+    </ul>
+  </div>
+  <div style=""background: #fff3cd; padding: 10px; margin: 10px 0; border-left: 5px solid #ffc107;"">
+    <h3 style=""margin-top:0;"">Teacher Talking Points</h3>
+    <ul>
+      <li>""Let’s reflect on how archaeology isn’t just about objects—it reveals stories of people, communities, and change.""</li>
+      <li>""Consider how advances in technology—like 3D modeling and multimodal AI—continue to change how we uncover and share the past.""</li>
+      <li>""Thinking critically about history helps us be more thoughtful about the present.""</li>
+    </ul>
+  </div>
+  <div style=""background: #e2f0d9; padding: 10px; border-left: 5px solid #4caf50;"">
+    <h3 style=""margin-top:0;"">Teacher Directions</h3>
+    <ul>
+      <li>Wrap up by inviting discussion using the reflection prompts.</li>
+      <li>Use the cursor or highlight tool to focus on particularly thought-provoking extension ideas.</li>
+      <li>Encourage students to pursue further research or project ideas, connecting archaeology to their own interests or to current technology like Gemini 2.0 mentioned in the provided content.</li>
+    </ul>
+  </div>
+</div>"
